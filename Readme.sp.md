@@ -3,7 +3,7 @@
 # Edge Setup Guard
 
 **Nombre japonés:** Edge 自動セットアップ監視ガード  
-**Versión:** 1.0.0  
+**Versión:** 1.0.1  
 **Autor:** [@S2OUnicus](https://github.com/S2OUnicus)
 
 Utilidad PowerShell para Windows 11 que bloquea la configuración automática no deseada del navegador Edge mediante varias capas independientes y mantiene el estado seleccionado con un Watchdog. También integra inicialización, comprobación de estado, retirada selectiva, recuperación de emergencia e instalación de arranque de Chromium sin usar un navegador.
@@ -91,7 +91,7 @@ Japonés, inglés, chino, coreano, francés, alemán, español y cingalés. El i
 
 Bloquea las rutas ejecutables de Edge.
 
-Seguridad de v1.0.0:
+Seguridad de v1.0.1:
 
 - No modifica automáticamente reglas AppLocker ajenas al proyecto
 - Solo reconoce como propias las reglas actuales y nombres heredados conocidos
@@ -222,7 +222,7 @@ Contiene línea base, línea base AppLocker, configuración, copia del script Wa
 
 - **Una compilación antigua con AppLocker bloquea Bloc de notas, Store, Calculadora o algunas rutas de PowerShell con un mensaje del administrador del sistema:** [Emergencia 0x01](Doc/Emergence/0x01.sp.md) — [BAT de recuperación automática](Doc/Emergence/0x01-Fix.bat)
 
-v1.0.0 rediseña la parte AppLocker para evitar este fallo.
+v1.0.1 rediseña la parte AppLocker para evitar este fallo.
 
 ## Historial
 

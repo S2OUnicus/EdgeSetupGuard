@@ -3,7 +3,7 @@
 # Edge Setup Guard
 
 **Japanese name:** Edge 自動セットアップ監視ガード  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **Author:** [@S2OUnicus](https://github.com/S2OUnicus)
 
 Edge Setup Guard is a Windows 11 PowerShell utility that blocks unwanted automatic Edge browser setup through multiple independent layers and continuously reapplies the selected state with a watchdog. It also provides initialization, status inspection, selective removal, emergency recovery, and a browser-free Chromium bootstrap.
@@ -104,7 +104,7 @@ The base layer is always applied before optional blocking rules.
 
 Blocks Edge executable paths with AppLocker.
 
-Safety measures in v1.0.0:
+Safety measures in v1.0.1:
 
 - Existing unrelated AppLocker rules are detected and preserved; automatic AppLocker application is refused in that case
 - Only exact project rule names and known legacy rule names are treated as project-owned
@@ -341,7 +341,7 @@ Important files can include:
 
 - **Built-in apps such as Notepad, Store, Calculator, or some PowerShell launch paths are blocked after an old AppLocker-based build:** [Emergency 0x01](Doc/Emergence/0x01.md) — [automatic recovery BAT](Doc/Emergence/0x01-Fix.bat)
 
-The v1.0.0 AppLocker implementation was redesigned specifically to prevent this failure mode.
+The v1.0.1 AppLocker implementation was redesigned specifically to prevent this failure mode.
 
 ## Project files
 

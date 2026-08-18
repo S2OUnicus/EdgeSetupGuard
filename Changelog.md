@@ -2,6 +2,14 @@
 
 All notable project changes are recorded here.
 
+## v1.0.1 — 2026-08-18
+
+### Fixed
+
+- Fixed a Windows PowerShell 5.1 parser failure in the French UI strings. PowerShell treats the typographic right single quotation mark (`U+2019`) as a quotation delimiter, so phrases such as `l’état` could terminate a single-quoted string unexpectedly and cause cascading `ParserError` messages.
+- Re-encoded the affected French apostrophes as PowerShell-safe escaped ASCII apostrophes while preserving the displayed French text.
+- Added a release validation check that rejects smart quotation marks (`U+2018`, `U+2019`, `U+201C`, `U+201D`) in the PowerShell source.
+
 ## v1.0.0 — 2026-08-18
 
 First public release of **Edge Setup Guard / Edge 自動セットアップ監視ガード**.

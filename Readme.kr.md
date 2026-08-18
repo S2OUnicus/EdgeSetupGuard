@@ -3,7 +3,7 @@
 # Edge Setup Guard
 
 **일본어 이름:** Edge 自動セットアップ監視ガード  
-**버전:** 1.0.0  
+**버전:** 1.0.1  
 **작성자:** [@S2OUnicus](https://github.com/S2OUnicus)
 
 Windows 11에서 원치 않는 Edge 브라우저 자동 설정을 여러 독립 계층으로 차단하고, 선택한 상태를 Watchdog가 지속적으로 다시 적용하는 PowerShell 도구입니다. 초기화, 상태 확인, 개별 해제, 긴급 복구 및 브라우저 없이 Chromium을 내려받는 기능도 포함합니다.
@@ -91,7 +91,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Edge-Install-Blocker.
 
 Edge 실행 경로를 AppLocker로 거부합니다.
 
-v1.0.0 안전 설계:
+v1.0.1 안전 설계:
 
 - 프로젝트와 무관한 기존 AppLocker 규칙이 있으면 자동 적용 거부
 - 현재 프로젝트 규칙과 알려진 레거시 규칙 이름만 프로젝트 소유로 판정
@@ -222,7 +222,7 @@ C:\ProgramData\S2O\EdgeInstallBlocker\
 
 - **이전 빌드의 AppLocker 최대 구성 후 메모장, Store, 계산기 또는 일부 PowerShell 실행 경로가 시스템 관리자에 의해 차단됨:** [긴급 조치 0x01](Doc/Emergence/0x01.kr.md) — [자동 복구 BAT](Doc/Emergence/0x01-Fix.bat)
 
-v1.0.0에서는 이 문제를 방지하도록 AppLocker 부분을 다시 설계했습니다.
+v1.0.1에서는 이 문제를 방지하도록 AppLocker 부분을 다시 설계했습니다.
 
 ## 변경 기록
 

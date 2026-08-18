@@ -3,7 +3,7 @@
 # Edge 自動セットアップ監視ガード
 
 **英語名:** Edge Setup Guard  
-**バージョン:** 1.0.0  
+**バージョン:** 1.0.1  
 **作者:** [@S2OUnicus](https://github.com/S2OUnicus)
 
 EdgeブラウザがWindows 11上で意図せず再セットアップされることを複数のレイヤーで禁止し、選択した禁止状態をWatchdogで継続監視・再適用するPowerShellツールです。初期化、状態確認、個別解除、緊急修復、ブラウザを使わないChromium導入も統合しています。
@@ -104,7 +104,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Edge-Install-Blocker.
 
 AppLockerでEdge実行ファイルの標準パスを拒否します。
 
-v1.0.0の安全対策：
+v1.0.1の安全対策：
 
 - 本プロジェクトと無関係な既存AppLockerルールを検出した場合、自動変更を拒否
 - 自分のルールと判断する対象を、本版のルール名と既知の旧版ルール名だけに限定
@@ -342,7 +342,7 @@ C:\ProgramData\S2O\EdgeInstallBlocker\
 
 - **旧版でAppLockerを含む最大構成を適用した後、メモ帳、Store、電卓、一部のPowerShell起動経路などが「システム管理者によってブロックされています」と表示される：** [緊急処置 0x01](Doc/Emergence/0x01.ja.md) — [自動修復BAT](Doc/Emergence/0x01-Fix.bat)
 
-v1.0.0ではこの問題の再発防止を目的にAppLocker部分を再設計しています。
+v1.0.1ではこの問題の再発防止を目的にAppLocker部分を再設計しています。
 
 ## ファイル構成
 

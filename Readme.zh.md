@@ -3,7 +3,7 @@
 # Edge Setup Guard
 
 **日文名称：** Edge 自動セットアップ監視ガード  
-**版本：** 1.0.0  
+**版本：** 1.0.1  
 **作者：** [@S2OUnicus](https://github.com/S2OUnicus)
 
 这是一个面向Windows 11的PowerShell工具，通过多个独立层阻止Edge浏览器被自动重新设置，并通过Watchdog持续重新应用用户选择的状态。项目还集成初始化、状态检查、单独解除、紧急修复以及无需浏览器的Chromium引导安装。
@@ -91,7 +91,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Edge-Install-Blocker.
 
 使用AppLocker阻止Edge可执行文件路径。
 
-v1.0.0安全措施：
+v1.0.1安全措施：
 
 - 检测到与本项目无关的既有AppLocker规则时拒绝自动修改
 - 仅将本项目当前规则名和已知旧版规则名识别为项目规则
@@ -235,7 +235,7 @@ C:\ProgramData\S2O\EdgeInstallBlocker\
 
 - **旧版使用AppLocker最大配置后，记事本、Store、计算器或部分PowerShell启动路径提示被系统管理员阻止：** [紧急处理0x01](Doc/Emergence/0x01.zh.md) — [自动修复BAT](Doc/Emergence/0x01-Fix.bat)
 
-v1.0.0重新设计了AppLocker部分以防止该故障再次发生。
+v1.0.1重新设计了AppLocker部分以防止该故障再次发生。
 
 ## 变更记录
 
